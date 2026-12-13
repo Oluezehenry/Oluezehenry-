@@ -1,4 +1,4 @@
-# Oluezehenry-
+# Oluezehenry 
 Personal developer profile and technical portfolio
 Hi, I'm Olueze Henry 👋
 
